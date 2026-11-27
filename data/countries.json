@@ -1,0 +1,16 @@
+{
+  "countries": [
+    {"name": "Iran", "region": "Middle East"},
+    {"name": "Japan", "region": "East Asia"},
+    {"name": "United States", "region": "North America"},
+    {"name": "Brazil", "region": "South America"},
+    {"name": "Egypt", "region": "North Africa"},
+    {"name": "Germany", "region": "Western Europe"},
+    {"name": "India", "region": "South Asia"},
+    {"name": "Nigeria", "region": "West Africa"},
+    {"name": "Mexico", "region": "North America"},
+    {"name": "South Korea", "region": "East Asia"},
+    {"name": "Turkey", "region": "Middle East"},
+    {"name": "Kenya", "region": "East Africa"}
+  ]
+}

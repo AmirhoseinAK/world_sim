@@ -1,0 +1,22 @@
+# ==== LLM settings ====
+llm:
+  base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+  api_key_env: "GEMINI_API_KEY"
+  model: "gemini-3.5-flash"
+  temperature: 0.8
+  max_tokens: 2000
+  timeout: 60
+
+# ==== Web search ====
+web_search:
+  enabled: false           # disabled for now (DuckDuckGo blocked from Iran)
+  provider: "duckduckgo"
+  max_results: 4
+  region: "wt-wt"
+
+# ==== Game settings ====
+game:
+  language: "en"
+  save_dir: "saves"
+  max_history: 20
+  
